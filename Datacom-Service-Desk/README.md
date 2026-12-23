@@ -75,3 +75,84 @@ When handling a support request:
 ---
 
 *These notes summarise the customer-service and ticket-management concepts covered in my Datacom Service Desk Forage simulation. I will add further task evidence and reflections as I complete the simulation.*
+
+
+## 5. Practical Example — Ticket #54321: GreenScape Landscaping Email Access Issue
+
+### Ticket overview
+
+- **Customer:** Jenna Marshall, Office Manager at GreenScape Landscaping.
+- **Affected account:** support@greenscapelandscaping.com
+- **Priority:** High.
+- **Reported issue:** The login page refreshes whenever the customer attempts to sign in, without displaying an error message.
+- **Business impact:** The customer cannot access the main email account, disrupting communication with clients and suppliers.
+- **Initial scope:** The cause is not yet confirmed. Possible areas to investigate include browser/session problems, device-specific issues, network connectivity, account authentication, or an email-service outage.
+
+### Initial assessment and troubleshooting plan
+
+1. **Clarify the scope:** Ask whether the issue affects one user or multiple employees, and whether it occurs on different devices and browsers.
+2. **Check connectivity:** Confirm that the user's internet connection is stable and that other websites or services work.
+3. **Check browser behaviour:** Ask the user to try a supported alternative browser and, where appropriate, clear the browser cache and cookies.
+4. **Check service status:** Follow the organisation's approved process to check whether the email service has an outage or known incident.
+5. **Handle account recovery safely:** If evidence points to an authentication problem, guide the user through the approved password-reset process. Never ask the user to send or disclose their password.
+6. **Escalate when needed:** If basic checks do not resolve the issue, pass the ticket to the appropriate email or identity-support team with the troubleshooting results.
+7. **Confirm and document:** Record each action, result, communication, and escalation. After a fix, ask Jenna to confirm that access is restored and update the ticket.
+
+### Customer response email
+
+**Subject: RE: Urgent: Email Access Issue – GreenScape Landscaping**
+
+Dear Jenna,
+
+Good morning.
+
+My name is [Your Name], and I will be assisting you with your email access issue. I understand how important your main email account is to your daily operations, and I apologise for the inconvenience this has caused.
+
+I would like to gather a little more information so that I can identify the cause of the problem:
+
+1. Does the login page refresh on multiple devices, such as your computer and mobile phone?
+2. Have you tried accessing the account using a different web browser?
+3. Are other employees experiencing the same issue?
+4. Can you access other websites and online services without any problems?
+
+In the meantime, please try the following basic troubleshooting steps:
+
+- Clear your browser's cache and cookies.
+- Try signing in using a different supported browser.
+- Check that your internet connection is stable.
+- Try accessing your email using another device, if available.
+
+Please do not share your password with me. If a password reset becomes necessary, I will guide you through the approved process.
+
+I will investigate the issue further and keep you updated on our progress. Once access has been restored, I will follow up with you to confirm that everything is working correctly.
+
+Thank you for your patience and cooperation. I look forward to resolving this issue as soon as possible.
+
+Kind regards,
+
+[Your Name]  
+Datacom Service Desk Support
+
+### Why this response is effective
+
+- **Empathy:** Acknowledges the impact on GreenScape's daily operations.
+- **Clear communication:** Uses simple language and asks focused questions.
+- **Structured troubleshooting:** Starts with checks that help narrow down the cause before taking further action.
+- **Security awareness:** Does not request the customer's password and uses an approved recovery process.
+- **Follow-up:** Commits to keeping the customer informed and confirming that access works after the issue is resolved.
+
+### Ticket documentation template
+
+| Field | Record |
+|---|---|
+| Ticket number | 54321 |
+| Customer | Jenna Marshall — GreenScape Landscaping |
+| Priority | High |
+| Issue | Email login page refreshes without an error message |
+| Initial status | Open — investigation required |
+| Checks completed | To be recorded as troubleshooting is performed |
+| Findings | Pending customer responses and investigation |
+| Resolution | Pending |
+| Follow-up | Confirm email access with Jenna after resolution |
+
+*Important: The email above is the initial customer response, not a claim that the issue has been fixed. Only record troubleshooting as completed after it has actually been performed, and update the findings and resolution based on evidence.*
