@@ -411,3 +411,91 @@ Both reports identify the same incident, customer, impact, browser-related cause
 The Forage example provides a concise completed report and demonstrates the level of detail expected in an incident record. My report gives more explanation of the troubleshooting logic and is careful to distinguish known facts from missing information. The example includes a two-hour resolution estimate and positive customer feedback; these details should only be used in my final record if they are accepted as plausible exercise details or confirmed by the ticket.
 
 **My key learning:** A professional incident report must be clear, complete, and evidence-based. It should explain not only what fixed the issue, but also how the cause was identified, how the customer was affected, and what can prevent similar incidents in future.
+
+
+## 11. ITIL Processes — Foundations of IT Service Management
+
+### What is ITIL?
+
+The Information Technology Infrastructure Library (ITIL) is a globally recognised framework of guidance and best practices for managing IT services. It helps organisations deliver reliable services that meet business and customer needs.
+
+Earlier ITIL versions described a service lifecycle with stages such as service strategy, service design, service transition, service operation, and continual service improvement. **ITIL 4** uses a broader Service Value System (SVS), which explains how an organisation's components and activities work together to create value through services.
+
+### Key principles and concepts
+
+#### 1. Service Value System (SVS)
+
+ITIL 4's Service Value System describes how an organisation's components and activities work together to create value. It includes:
+
+- **Guiding principles:** Recommendations that guide decisions and actions.
+- **Governance:** How the organisation is directed and controlled.
+- **Service value chain:** The interconnected activities used to create and deliver services.
+- **Practices:** Organisational resources and capabilities used to perform work.
+- **Continual improvement:** Ongoing efforts to improve services, processes, and outcomes.
+
+#### 2. Four dimensions of service management
+
+ITIL 4 identifies four dimensions that should be considered together when managing services:
+
+1. **Organisations and people:** Roles, responsibilities, skills, communication, and organisational culture.
+2. **Information and technology:** Information, knowledge, tools, infrastructure, and technology needed to deliver services.
+3. **Partners and suppliers:** External organisations and suppliers that contribute to service delivery.
+4. **Value streams and processes:** The activities and workflows required to create and deliver services.
+
+Considering all four dimensions helps prevent an organisation from focusing on technology while overlooking people, suppliers, or the processes needed to deliver value.
+
+### Incident management
+
+Incident management aims to minimise the negative impact of incidents by restoring normal service operation as quickly as possible.
+
+An **incident** is an unplanned interruption to an IT service, or a reduction in the quality of an IT service.
+
+Typical incident management activities include:
+
+1. **Identification and logging:** Record the incident and capture the relevant details.
+2. **Categorisation and prioritisation:** Classify the issue and assess its impact and urgency.
+3. **Initial diagnosis:** Carry out suitable first-line checks and consult available knowledge.
+4. **Escalation:** Involve another support team or a specialist when the issue cannot be resolved at the current support level.
+5. **Investigation and diagnosis:** Analyse the evidence to understand the cause and identify a suitable solution.
+6. **Resolution and recovery:** Apply the fix and restore the affected service.
+7. **Closure:** Confirm that the service has been restored, record the outcome, and close the incident according to the organisation's process.
+
+### Service requests
+
+A **service request** is a formal request from a user for a service-related action. Examples include requesting information or advice, access to an approved service, or a routine service action.
+
+Service requests are generally planned, standard activities. They differ from incidents because they do not necessarily involve an unplanned interruption or reduction in service quality.
+
+Service requests should be recorded, assessed, approved where required, fulfilled, and closed using the organisation's request fulfilment process.
+
+### Incident vs. service request
+
+| Incident | Service request |
+|---|---|
+| An unplanned interruption or reduction in service quality. | A request for a standard service action, information, or access. |
+| Focuses on restoring normal service. | Focuses on fulfilling the user's request. |
+| Example: A user cannot access their work email because the login process is failing. | Example: A user requests access to an approved shared mailbox. |
+| Usually prioritised according to impact and urgency. | Usually handled according to the request type, approval requirements, and agreed fulfilment process. |
+
+### Benefits of using ITIL practices
+
+- **Improved efficiency:** Standard processes help teams handle incidents and requests consistently.
+- **Better service quality:** Clear procedures support reliable services that meet business needs.
+- **Customer satisfaction:** Timely updates, effective resolutions, and organised request fulfilment improve the user experience.
+- **Clear accountability:** Defined roles and records help teams understand who is responsible for each action.
+- **Continual improvement:** Incident and request records can reveal recurring issues and opportunities to improve services.
+
+### Applying ITIL to the GreenScape incident
+
+Ticket #54321 is an example of **incident management**, because GreenScape experienced an unplanned loss of access to its email service.
+
+The service desk recorded the issue, assessed it as High priority because of its business impact, investigated the login behaviour, identified the browser cache and cookies as the cause, and guided Jenna through the steps that restored access. The resolution and preventive recommendations were then documented.
+
+If Jenna had instead asked the service desk to provide access to an additional approved mailbox, that would normally be handled as a **service request**, rather than an incident.
+
+### Key learning reflection
+
+I learned that IT support is not only about fixing technical faults. It also involves following consistent processes so that incidents are prioritised, investigated, resolved, and documented correctly. Understanding the difference between an incident and a service request helps a service desk choose the correct workflow.
+
+**My key takeaway:** Incident management restores a service that has been disrupted, while service request management fulfils a user's standard request. ITIL provides guidance that helps service desk teams deliver both consistently and create value for users and the organisation.
+
