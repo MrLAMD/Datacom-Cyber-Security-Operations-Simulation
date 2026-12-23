@@ -133,6 +133,90 @@ Kind regards,
 [Your Name]  
 Datacom Service Desk Support
 
+## 6. Next Task — Incident Report: GreenScape Email Access Issue
+
+This incident report documents the investigation and resolution of Ticket #54321. The scenario details below follow the completed Forage exercise. Any additional customer responses not explicitly provided in the task are presented as plausible exercise details, not independently verified facts.
+
+### Incident details
+
+| Field | Details |
+|---|---|
+| Incident / ticket number | 54321 |
+| Customer | GreenScape Landscaping |
+| Main contact | Jenna Marshall, Office Manager |
+| Affected service | support@greenscapelandscaping.com email account |
+| Priority | High |
+| Incident category | Email access / browser issue |
+| Status | Resolved |
+| Root cause | Outdated browser cache and cookies interfered with the login process |
+
+### 1. Incident description
+
+GreenScape Landscaping reported that its main email account could not be accessed. When Jenna Marshall attempted to sign in, the login page repeatedly refreshed without displaying an error message. The issue began late the previous day and no recent account-setting or password changes had been reported.
+
+The loss of access disrupted the company's normal communication with clients and suppliers, making this a high-priority incident.
+
+### 2. Detailed analysis
+
+The initial investigation focused on whether the problem was related to the browser, device, network connection, account authentication, or the email service.
+
+The support agent gathered information from Jenna about the login behaviour and used browser testing to narrow down the cause. The investigation established that the issue was browser-specific rather than a confirmed account-wide or service-wide failure.
+
+The key diagnostic checks were:
+
+- Confirming that the login page refreshed during sign-in without showing an error.
+- Comparing the behaviour when using a normal browser session with an incognito/private session.
+- Considering whether stored browser data could be interfering with the login process.
+
+The successful incognito test indicated that the issue was likely connected to data stored in the normal browser session. The root cause was identified as an outdated browser cache and cookies interfering with the login process.
+
+### 3. Resolution steps
+
+1. Guided Jenna through clearing the browser's cache and cookies.
+2. Asked Jenna to close and reopen the browser after clearing the stored data.
+3. Guided her to attempt signing in through an incognito/private window.
+4. The incognito attempt allowed access to the email account, confirming that the normal browser session data was contributing to the problem.
+5. Jenna was advised to keep the browser updated and to clear cached data if similar browser-related login problems occurred again.
+
+### 4. Outcome and follow-up
+
+The email access issue was successfully resolved. Jenna was able to access the account after clearing the browser cache and cookies and testing the login through an incognito window.
+
+Preventive recommendations provided:
+
+- Keep the browser updated to a supported version.
+- Clear browser cache and cookies when similar loading or sign-in issues occur.
+- Use a private/incognito window as a diagnostic test when a website behaves differently in a normal session.
+- Contact the service desk if the issue returns or begins affecting other users or devices.
+
+### 5. Lessons learned and recommendations
+
+**For the support team:**
+- Start with focused questions that establish the scope of the incident.
+- Compare normal and private browser sessions when login behaviour suggests a browser-related problem.
+- Test one change at a time and record the result so the root cause can be identified.
+- Do not assume an account or email-service failure before checking simpler browser-related causes.
+- Explain troubleshooting steps clearly and confirm with the customer that access has been restored.
+
+**For the customer:**
+- Keep browsers updated.
+- Use a private/incognito session as a safe diagnostic comparison when a login page behaves unexpectedly.
+- Contact the service desk if the problem persists after basic browser troubleshooting.
+
+### 6. Documentation and closure
+
+The ticket should contain the original issue description, business impact, questions asked, troubleshooting steps, results, confirmed root cause, resolution, customer confirmation, and preventive recommendations.
+
+**Closure summary:** Ticket #54321 — Resolved. Browser cache and cookies interfered with the email login process. Jenna cleared the stored browser data and successfully accessed the account using an incognito window. Preventive browser-maintenance advice was provided.
+
+Accurate documentation gives other service desk agents a reliable record to consult if the issue happens again. It can also help the team recognise similar browser-related incidents more quickly and contribute a useful solution to the internal knowledge base.
+
+### Incident report reflection
+
+This incident demonstrates that an email access problem is not always caused by an incorrect password or a server outage. Comparing browser sessions helped isolate the issue, while clear customer instructions helped resolve it. The main lesson is to troubleshoot systematically, document evidence, and confirm the outcome with the user before closing a ticket.
+
+---
+
 ### Why this response is effective
 
 - **Empathy:** Acknowledges the impact on GreenScape's daily operations.
@@ -158,7 +242,7 @@ Datacom Service Desk Support
 *Important: The email above is the initial customer response, not a claim that the issue has been fixed. Only record troubleshooting as completed after it has actually been performed, and update the findings and resolution based on evidence.*
 
 
-## 6. Forage Example Answer — Professional Reference
+## 7. Forage Example Answer — Professional Reference
 
 The following is the example answer provided in the Datacom Service Desk simulation. It is included as a reference so I can compare my own response with the professional example and identify areas for improvement.
 
@@ -188,7 +272,7 @@ Warm regards,
 Forager  
 Service Desk Agent, Datacom Managed Services Team
 
-## 7. Comparison — My Response vs. the Forage Example Answer
+## 8. Comparison — My Response vs. the Forage Example Answer
 
 Both responses are professional and aim to reassure Jenna, gather information, and begin troubleshooting. The example answer is more closely tailored to the details in the ticket, while my response includes a few additional checks and a stronger explicit security reminder.
 
