@@ -596,3 +596,26 @@ This is a hypothetical variation for learning. In the actual GreenScape exercise
 I learned that effective escalation depends on recognising the limits of first-line support, recording evidence, selecting the right specialist team, and communicating clearly with the customer. A good handover saves time because the next team receives the information and troubleshooting results it needs.
 
 **My key takeaway:** Escalate when the issue requires expertise, access, or resources beyond your level. Document what has happened, explain the next steps to the customer, and continue tracking the incident until the outcome is confirmed.
+
+
+## 13. Overall Conclusion — Datacom Service Desk Job Simulation
+
+Completing Datacom's Service Desk Job Simulation on Forage helped me understand how IT support teams manage incidents and assist customers in a professional environment.
+
+During the simulation, I practised prioritising support tickets, applying ITIL incident-management processes, documenting technical issues, escalating complex problems, and writing clear customer updates. The network outage task showed me why business impact and urgency must guide decisions, especially when several clients are affected.
+
+### Skills developed
+
+- Analytical Thinking
+- Communication Skills
+- Critical Thinking
+- Documentation
+- IT Service Management
+- Problem Solving
+- Time Management
+
+### Final reflection
+
+This simulation strengthened my interest in IT support, networking, and cybersecurity. It gave me practical insight into service desk responsibilities and showed me that good IT support requires more than technical knowledge: it also depends on clear communication, careful documentation, sound judgement, and a strong focus on the customer.
+
+I will use what I learned as a foundation for further technical study, practical labs, and future opportunities in the IT industry.
