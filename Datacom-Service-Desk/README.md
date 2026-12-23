@@ -307,3 +307,107 @@ Both responses are professional and aim to reassure Jenna, gather information, a
 My response covered the main customer-service principles and included useful troubleshooting questions. The Forage example improves on it by being more specific to the ticket, asking about recent changes, and using a warmer, more reassuring opening. My response also included a useful security reminder and a clearer commitment to follow up after resolution.
 
 **My key learning:** A strong service desk response should combine empathy, ticket-specific questions, safe and relevant troubleshooting, clear communication, and follow-up. The goal is not to send the longest email; it is to ask the most useful questions and help the customer understand what happens next.
+
+
+## 9. Forage Example Answer — Incident Report
+
+The following is the example answer supplied with the Datacom Service Desk simulation. It is included in full as a reference for reviewing my completed incident report.
+
+### Service Desk Incident Report
+
+**Report Prepared By**
+
+- **Name:** Forager
+- **Date:** DD/MM/YYYY
+- **Role/Position:** Service Desk Agent
+
+**Incident Details**
+
+- **Incident ID:** 54321
+- **Date and Time of Incident:** DD/MM/YYYY
+- **Reported By:** Jenna Marshall
+- **Client Company Name:** GreenScape Landscaping
+
+**Incident Description**
+
+- **Brief Description of the Incident:** Client was unable to access their main email account, causing significant disruption to their operations.
+- **Impact on Client Operations:** Hindered client communication with customers and suppliers, affecting daily business activities.
+
+**Initial Assessment**
+
+- **Initial Hypothesis of the Issue:** Possible issues with password authentication, internet connectivity, or email server settings.
+- **Relevant Information Gathered:** No error messages were reported; the login page refreshed upon attempting to sign in.
+
+**Detailed Analysis**
+
+- **Steps Taken to Identify the Problem:** 
+- **Questions Asked:** Inquired about recent changes to account settings, browser usage, and whether the issue occurred across different devices.
+- **Client Responses:** No recent changes were made, and the issue persisted across multiple browsers but was not tested on different devices.
+- **Key Findings:** Determined the issue was likely related to browser-specific problems, such as outdated cache or cookies.
+
+**Resolution Steps**
+
+- **Detailed Steps Taken to Resolve the Issue:** Advised clearing the browser’s cache and cookies and attempting to access the email via an incognito window.
+- **Client Actions:** Client followed the steps and was able to access the email account successfully.
+- **Resolution Timeframe:** Approximately 2 hours from the initial report to resolution.
+
+**Outcome and Follow-Up**
+
+- **Confirmation of Resolution:** Client confirmed email access was restored and operations could resume as normal.
+- **Client Satisfaction:** Client expressed gratitude and satisfaction with the prompt and effective resolution.
+- **Follow-Up Actions Recommended to the Client:** Advised regularly clearing cache and cookies and considering an update or switch to a more stable browser.
+
+**Lessons Learned and Recommendations**
+
+- **Insights Gained:** Reinforced the importance of considering simple solutions, such as browser issues, before escalating.
+- **Recommendations for Preventing Similar Incidents:** Encourage clients to maintain updated browsers and clear cache regularly.
+- **Suggestions for Process Improvement:** Implement a step in the troubleshooting process to check for browser compatibility issues early on.
+
+**Documentation and Closure**
+
+- **How was the incident documented in the ticketing system?** All communication, troubleshooting steps, and resolutions were logged in the ticketing system under Incident ID 54321.
+- **Any additional notes or comments:** The incident highlights the need for ongoing education for clients on basic troubleshooting steps, which could reduce the volume of similar tickets.
+
+**Sign-Off**
+
+- **Prepared by (Signature):** Forager
+- **Date:** DD/MM/YYYY
+
+## 10. Comparison — My Incident Report vs. the Forage Example
+
+Both reports identify the same incident, customer, impact, browser-related cause, and successful resolution. The Forage example includes several specific outcome details that were not stated directly in the task description, while my report was more cautious about marking unknown information.
+
+| Area | My completed report | Forage example answer |
+|---|---|---|
+| Prepared by | Uses my full name, Likhona Avumile Mtengwana Dakuse. | Uses the simulation name, Forager. |
+| Incident date and time | Notes that the exact date and time were not supplied. | Uses DD/MM/YYYY placeholders. |
+| Initial assessment | Lists browser/session, device, network, authentication, and service-outage possibilities. | Lists password authentication, internet connectivity, and email server settings. |
+| Questions and responses | Records the known details and labels additional response details cautiously. | Says Jenna reported no recent changes and the issue persisted across multiple browsers, but was not tested across devices. |
+| Root cause | Identifies outdated browser cache and cookies interfering with login. | Identifies a likely browser-specific issue involving outdated cache or cookies. |
+| Resolution | Describes clearing cache and cookies and using an incognito window. | Gives the same core resolution steps. |
+| Resolution timeframe | States that the exact duration was not provided. | Gives approximately two hours. |
+| Confirmation and satisfaction | Records successful access but does not invent a customer satisfaction quote or rating. | States that the client confirmed normal access and expressed gratitude and satisfaction. |
+| Follow-up advice | Recommends keeping the browser updated, clearing cached data when needed, and using incognito mode as a diagnostic test. | Recommends regularly clearing cache and cookies and updating or switching to a more stable browser. |
+| Process improvement | Recommends a consistent first-line troubleshooting checklist and recording test results. | Recommends checking browser compatibility earlier in the troubleshooting process. |
+| Ticket closure | Explains which information should be recorded and gives a closure summary. | States that all communication, troubleshooting, and resolution details were logged under Incident ID 54321. |
+
+### What my report did well
+
+- **Personal ownership:** It identifies me as the person preparing the report rather than leaving the simulation name as the author.
+- **Clear structure:** It follows the template and explains the incident, investigation, resolution, and lessons learned.
+- **Technical reasoning:** It explains how comparing a normal browser session with an incognito session helped identify a browser-related cause.
+- **Careful reporting:** It avoids presenting an unprovided incident date, duration, or customer feedback as verified facts.
+- **Preventive thinking:** It includes recommendations for both the support team and the customer.
+
+### What I could improve
+
+- **Include confirmed diagnostic details:** Where supported by the exercise, state clearly whether the issue occurred across multiple browsers or devices.
+- **Record the timeline:** Add the actual incident date and time if the ticketing system provides them. The example estimates a two-hour resolution timeframe.
+- **Capture customer confirmation:** Record the customer's confirmation and feedback after resolution if received.
+- **Make the process improvement measurable:** Add browser compatibility and cache/cookie checks to the service desk's standard login troubleshooting checklist.
+
+### Overall reflection
+
+The Forage example provides a concise completed report and demonstrates the level of detail expected in an incident record. My report gives more explanation of the troubleshooting logic and is careful to distinguish known facts from missing information. The example includes a two-hour resolution estimate and positive customer feedback; these details should only be used in my final record if they are accepted as plausible exercise details or confirmed by the ticket.
+
+**My key learning:** A professional incident report must be clear, complete, and evidence-based. It should explain not only what fixed the issue, but also how the cause was identified, how the customer was affected, and what can prevent similar incidents in future.
