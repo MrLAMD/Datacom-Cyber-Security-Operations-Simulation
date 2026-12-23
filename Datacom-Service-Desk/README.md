@@ -156,3 +156,70 @@ Datacom Service Desk Support
 | Follow-up | Confirm email access with Jenna after resolution |
 
 *Important: The email above is the initial customer response, not a claim that the issue has been fixed. Only record troubleshooting as completed after it has actually been performed, and update the findings and resolution based on evidence.*
+
+
+## 6. Forage Example Answer — Professional Reference
+
+The following is the example answer provided in the Datacom Service Desk simulation. It is included as a reference so I can compare my own response with the professional example and identify areas for improvement.
+
+**Subject: Immediate Support for Your Email Access Issue - Ticket #54321**
+
+Dear Jenna,
+
+Good morning! I hope this message finds you well. My name is Forager, and I'm with the Datacom managed services team. I've received your ticket regarding the difficulties you're experiencing with accessing the support@greenscapelandscaping.com email account. I understand how crucial email communication is for your operations, and I want to assure you that promptly resolving this issue is my top priority.
+
+To help us pinpoint and resolve the issue as efficiently as possible, could you please provide a bit more information on the following:
+
+1. **Browser and device use:** Have you tried accessing your email on different browsers or devices? If so, did the issue persist across all of them?
+2. **Recent changes:** Although you mentioned no recent changes to account settings or the password, have there been any updates or changes to your internet service or security software?
+3. **Error messages:** While you noted the absence of an error message, it would be helpful to know about any other unusual behaviour or notifications during login attempts.
+
+In the meantime, here are a few initial steps you can take that often resolve similar issues:
+
+- **Clear your browser's cache and cookies:** This can sometimes resolve loading issues with web pages.
+- **Try a different browser or a private/incognito window:** This can help us determine if the problem is related to browser settings.
+
+I look forward to your response to the above questions. Rest assured, we will work together to resolve this as quickly as possible.
+
+Thank you for your cooperation and patience. I'm here to support you every step of the way.
+
+Warm regards,
+
+Forager  
+Service Desk Agent, Datacom Managed Services Team
+
+## 7. Comparison — My Response vs. the Forage Example Answer
+
+Both responses are professional and aim to reassure Jenna, gather information, and begin troubleshooting. The example answer is more closely tailored to the details in the ticket, while my response includes a few additional checks and a stronger explicit security reminder.
+
+| Area | My response | Forage example answer |
+|---|---|---|
+| Introduction | Introduces myself as the person assisting with the issue. | Clearly identifies Forager and the Datacom managed services team, and references the ticket and affected email account. |
+| Empathy | Acknowledges the inconvenience and importance of email. | More strongly connects the email outage to GreenScape's operations and reassures Jenna that resolving it is a top priority. |
+| Diagnostic questions | Asks about multiple devices, browsers, other employees, and general internet access. | Asks about browsers and devices, recent internet or security-software changes, and unusual login behaviour. |
+| Troubleshooting | Suggests clearing cache and cookies, another browser, checking connectivity, and another device. | Focuses on clearing cache and cookies and testing another browser or a private/incognito window. |
+| Security | Explicitly tells the customer not to share their password and mentions an approved reset process if needed. | Does not mention password handling, but also does not request credentials. |
+| Tone | Professional, clear, and slightly more formal. | Warmer and more reassuring, with a stronger customer-service tone. |
+| Follow-up | Explicitly promises an update and confirmation after access is restored. | Invites Jenna to respond and reassures her that the team will work with her to resolve the issue. |
+
+### What I did well
+
+- I acknowledged the impact of the problem on the customer's work.
+- I asked useful questions to narrow down whether the issue was browser-, device-, or connection-related.
+- I gave practical first-line troubleshooting steps.
+- I included a password-safety reminder.
+- I explained that I would provide updates and confirm the issue was resolved.
+
+### What I could improve
+
+- **Make the opening more specific:** Identify the Datacom managed services team, mention Ticket #54321, and name the affected email account.
+- **Ask about recent changes:** The example checks for internet-service or security-software updates, which could help identify what changed before the issue began.
+- **Ask about unusual login behaviour:** This may reveal useful clues even when no formal error message appears.
+- **Use a private/incognito window as a test:** This can help determine whether browser settings or stored session data are contributing to the issue.
+- **Strengthen reassurance:** Clearly state that the issue is a priority and that the support team will work with the customer.
+
+### Overall reflection
+
+My response covered the main customer-service principles and included useful troubleshooting questions. The Forage example improves on it by being more specific to the ticket, asking about recent changes, and using a warmer, more reassuring opening. My response also included a useful security reminder and a clearer commitment to follow up after resolution.
+
+**My key learning:** A strong service desk response should combine empathy, ticket-specific questions, safe and relevant troubleshooting, clear communication, and follow-up. The goal is not to send the longest email; it is to ask the most useful questions and help the customer understand what happens next.
